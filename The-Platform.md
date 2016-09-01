@@ -2,7 +2,7 @@
 
 ![alt tag](https://github.com/nervousnet/nervousnet-android/blob/master/Resources/Images/Others/ppt_screens/Slide3.jpg)
 <br>
-####Terminology
+####Components and Terminology
 #####Mobile App - Native Mobile Application built for Android and iOS platforms. <br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- Allows users to view and share various Sensor related Data<br>
 &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- Required to be installed for running external apps (Axons) built using nervousnet PlatformAPI’s.<br>
