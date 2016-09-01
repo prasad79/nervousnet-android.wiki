@@ -12,3 +12,9 @@ other using interprocess communication (IPC). On Android, one process cannot nor
 talk, they need to decompose their objects into primitives that the operating system can understand, and marshall the objects across that
 boundary for you. The code to do that marshalling is tedious to write, so Android handles it for you with AIDL.”</i><br>
 https://developer.android.com/guide/components/aidl.html<br><br>
+
+
+The Nervousnet Android app uses Services to allow external native Android Apps to request sensor data using methods that are exposed. When the service is switched on the external apps can connect to the Nervousnet app and request for sensor data. When switched on the Nervousnet Mobile app keeps running in the background and listens for connection requests, processes the request and replies back with related data.<br><br>
+ The following methods can be used by developers of the external apps to request for Sensor Data:
+
+The list of methods will be updated as and when new functionality will be added.
