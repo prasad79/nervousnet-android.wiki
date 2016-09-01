@@ -1,0 +1,16 @@
+The Android App
+
+The Android nervousnet mobile application is based on the concept of Bound Services and Android Interface Definition
+Language (AIDL).<br>
+<i>“A Service is an application component that can perform long-running operations in the background and does not provide a user
+interface. Another application component can start a service and it will continue to run in the background even if the user switches to
+another application. Additionally, a component can bind to a service to interact with it and even perform interprocess communication
+(IPC).” </i><br>
+https://developer.android.com/guide/components/services.html<br><br>
+<i>“A bound service offers a client-server interface that allows components to interact with the service, send requests, get results, and even do so across processes with inter-process communication (IPC).”</i><br>
+https://developer.android.com/guide/components/bound-services.html<br><br>
+<i>“ AIDL allows you to define the programming interface that both the client and service agree upon in order to communicate with each
+other using interprocess communication (IPC). On Android, one process cannot normally access the memory of another process. So to
+talk, they need to decompose their objects into primitives that the operating system can understand, and marshall the objects across that
+boundary for you. The code to do that marshalling is tedious to write, so Android handles it for you with AIDL.”</i><br>
+https://developer.android.com/guide/components/aidl.html<br><br>
