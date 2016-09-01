@@ -1,5 +1,3 @@
-The Android App
-
 The Android nervousnet mobile application is based on the concept of Bound Services and Android Interface Definition
 Language (AIDL).<br>
 <i>“A Service is an application component that can perform long-running operations in the background and does not provide a user
