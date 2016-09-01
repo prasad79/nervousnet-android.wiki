@@ -6,5 +6,6 @@
 ***
 [Android App](https://github.com/nervousnet/nervousnet-android/wiki/android-app)
 ***
+[GitHub Structure](https://github.com/nervousnet/nervousnet-android/wiki/GitHub-Structure)
 
 
