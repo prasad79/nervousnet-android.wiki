@@ -32,5 +32,11 @@ The following methods can be used by developers of the external apps to request 
 	    `_sensorType = type of Sensors. Check LibConstants for types._`<br>
 	    `_startTime = from time , endTime = to time_`<br>
 	    `_cb = Callback object with list that will contain the returned objects of SensorReadings_*/`<br><br>
-	    
-The list of methods will be updated as and when new functionality will be added.
+
+Methods to be added in the future:
+/*`getAverage, getCorrelation, getEntropy, getKMeans,`
+	 `getLargest, getMaxValue, getMeanSquare, getMedian,`
+	`getMinValue, getRankLargest, getRankSmallest, getRms,`
+	 `getRmsError, getSensorDescriptorList, getSmallest, getSum,`
+	  `getSumSquare, getTimeRange, sd, var`*/
+The list of methods will be updated as and when new functionality will be added. 
