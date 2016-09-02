@@ -18,8 +18,8 @@ The Nervousnet Android app uses Services to allow external native Android Apps t
 
 The following methods can be used by developers of the external apps to request for Sensor Data:
 * ### SensorReading getLatestReading(long sensorType);
-	`/*<small>Returns latest Sensor values.`<br>
-          `sensorType = type of Sensor. Check LibConstants.java for types.`<br>
+	`/*<small>Returns latest Sensor values.<br>`
+          `sensorType = type of Sensor. Check LibConstants.java for types.<br>`
           `returns SensorReading object</small>*/`<br><br>
        	       	 
 * ### void getReading(long sensorType, RemoteCallback cb);
