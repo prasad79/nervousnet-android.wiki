@@ -74,6 +74,8 @@ build.gradle (Module) add:<br>
 
 ### NOTE: <br>
 Please look into the Sample Axons Project for Lightmeter to understand a sample implementation<br>
-A pdf with all these steps can be found at:
+A pdf with all these steps can be found at:<br>
 https://github.com/nervousnet/nervousnet-android/blob/master/Documents/Technical/Android/How-To_use_nervousnet_android_API.pdf
 
+
+***
