@@ -11,5 +11,5 @@ For using the nervousnet mobile API’s requires calling a remote interface defi
 _https://developer.android.com/guide/components/aidl.html#Calling_<br><br>
 
 ## Tools
-•	Android Studio 
-       _ (Please note the eclipse android Plugin is not supported anymore)_
+* •	Android Studio <br>
+       Please note the eclipse android Plugin is not supported anymore
