@@ -8,4 +8,4 @@
 ***
 [The Android Project](https://github.com/nervousnet/nervousnet-android/wiki/Nervousnet-Android-App)
 ***
-[Nervousnet Axons](https://github.com/nervousnet/nervousnet-android/wiki/Building-Axons---Native-Android)
+[Nervousnet Axons](https://github.com/nervousnet/nervousnet-android/wiki/Nervousnet-Axons)
