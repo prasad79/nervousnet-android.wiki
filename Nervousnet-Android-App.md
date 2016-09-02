@@ -17,17 +17,17 @@ https://developer.android.com/guide/components/aidl.html<br><br>
 The Nervousnet Android app uses Services to allow external native Android Apps to request sensor data using methods that are exposed. When the service is switched on the external apps can connect to the Nervousnet app and request for sensor data. When switched on the Nervousnet Mobile app keeps running in the background and listens for connection requests, processes the request and replies back with related data.<br><br>
 
 The following methods can be used by developers of the external apps to request for Sensor Data:
-* SensorReading getLatestReading(long sensorType);
-	/*_Returns latest Sensor values.  _
-_sensorType = type of Sensor. Check LibConstants.java for types._
- _returns SensorReading object_*/
+* ### SensorReading getLatestReading(long sensorType);
+	/*_Returns latest Sensor values._
+          _sensorType = type of Sensor. Check LibConstants.java for types._
+          _returns SensorReading object_*/
        	       	 
-* void getReading(long sensorType, RemoteCallback cb);
+* ### void getReading(long sensorType, RemoteCallback cb);
         /*_Returns latest Sensor value (single reading) using callback_
 	    _sensorType = type of Sensor. Check LibConstants for types._
 	    _cb = Callback object with list that will contain a single returned object of SensorReading_*/
 	    
-* void getReadings(long sensorType, long startTime, long endTime,  RemoteCallback cb);    
+* ### void getReadings(long sensorType, long startTime, long endTime,  RemoteCallback cb);    
 	 /*_Returns Sensor values in a List of SensorReading Objects using callback_
 	    _sensorType = type of Sensors. Check LibConstants for types._
 	    _startTime = from time , endTime = to time_
