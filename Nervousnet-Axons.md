@@ -56,7 +56,7 @@ build.gradle (Module) add:<br>
 `<brpublic void onServiceConnectionFailed(ErrorReading errorReading);`<br><br>
 
 4)	To connect to the Nervousnet Service<br><br>
-`nervousnetServiceController = new NervousnetServiceController(LightmeterActivity.this, this);`
+`nervousnetServiceController = new NervousnetServiceController(LightmeterActivity.this, this);`<br>
 `nervousnetServiceController.connect();`<br><br>
 
 5)	Once the service is connected a callback is received inside the method<br>
