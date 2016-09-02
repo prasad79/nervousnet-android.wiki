@@ -23,6 +23,6 @@ NervousnetRemote.aidl Interface inside nervousnetLIB/aidl folder lists all APIâ€
 * Lightmeter : <br>
       https://github.com/nervousnet/nervousnet-android/tree/master/MobileClients/Android/SampleExtensions/Lightmeter<br><br>
 * Accelerometer : <br>
-     https://github.com/nervousnet/nervousnet-android/tree/master/MobileClients/Android/SampleExtensions/Accelerometer<br<br>
+     https://github.com/nervousnet/nervousnet-android/tree/master/MobileClients/Android/SampleExtensions/Accelerometer<br><br>
 * Noisemeter : <br>
      https://github.com/nervousnet/nervousnet-android/tree/master/MobileClients/Android/SampleExtensions/Noisemeter<br><br>
