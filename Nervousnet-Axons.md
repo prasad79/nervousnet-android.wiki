@@ -72,4 +72,5 @@ build.gradle (Module) add:<br>
 `•	void getReadings(long sensorType, long startTime, long endTime, RemoteCallback cb);`<br>
 <br><br>
 
-### NOTE: ### Please look into the Sample Axons Project for Lightmeter to understand a sample implementation
+### NOTE: <br>
+Please look into the Sample Axons Project for Lightmeter to understand a sample implementation
