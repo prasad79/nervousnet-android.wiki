@@ -48,5 +48,6 @@ The list of methods will be updated as and when new functionality will be added.
 2. Start Android Studio -> File -> Open -> (path to nervousnet-android project/MobileClients/Android/nervousnet)
 3. Build and run the project on an emulator or Android device.   
 
-The latest version of the Nervousnet Android App can be downloaded from the following link:
-https://play.google.com/store/apps/details?id=ch.ethz.coss.nervousnet.hub
+The latest version of the Nervousnet Android App can be downloaded from Android Playstore at:
+
+_https://play.google.com/store/apps/details?id=ch.ethz.coss.nervousnet.hub_
