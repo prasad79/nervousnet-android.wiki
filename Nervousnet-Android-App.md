@@ -15,7 +15,7 @@ https://developer.android.com/guide/components/aidl.html<br><br>
 
 
 The Nervousnet Android app uses Services to allow external native Android Apps to request sensor data using methods that are exposed. When the service is switched on the external apps can connect to the Nervousnet app and request for sensor data. When switched on the Nervousnet Mobile app keeps running in the background and listens for connection requests, processes the request and replies back with related data.<br><br>
-
+<hr>
 The following methods can be used by developers of the external apps to request for Sensor Data:
 * ### SensorReading getLatestReading(long sensorType);
 	`/*Returns latest Sensor values.<br>`
@@ -32,11 +32,12 @@ The following methods can be used by developers of the external apps to request 
 	    `_sensorType = type of Sensors. Check LibConstants for types._`<br>
 	    `_startTime = from time , endTime = to time_`<br>
 	    `_cb = Callback object with list that will contain the returned objects of SensorReadings_*/`<br><br>
-
+<hr>
 Methods to be added in the future:
 `getAverage, getCorrelation, getEntropy, getKMeans,`
 	 `getLargest, getMaxValue, getMeanSquare, getMedian,`
 	`getMinValue, getRankLargest, getRankSmallest, getRms,`
 	 `getRmsError, getSensorDescriptorList, getSmallest, getSum,`
 	  `getSumSquare, getTimeRange, sd, var`
+<br><br>
 The list of methods will be updated as and when new functionality will be added. 
