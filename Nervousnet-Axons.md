@@ -28,37 +28,34 @@ NervousnetRemote.aidl Interface inside nervousnetLIB/aidl folder lists all API�
      https://github.com/nervousnet/nervousnet-android/tree/master/MobileClients/Android/SampleExtensions/Noisemeter<br><br>
 
 ## Steps to connect your Android App(Axon) to Nervousnet Service:<br>
-1)	Include the nervousnetLIB project as a library project of your Android project. 
-In Android Studio,:
-•	build.gradle (Project) add:
-repositories {
-    jcenter()
-}
+1)	Include the nervousnetLIB project as a library project of your Android project. <br>
+In Android Studio:<br>
+`build.gradle (Project) add:`
+`repositories {`
+    `jcenter()`
+`}`
 
+<br>
+`build.gradle (Module) add: `
+`dependencies {`
+    `compile 'ch.ethz.coss.nervousnet:nervousnetLIB:0.7.35'`
+`}`
 
-•	build.gradle (Module) add: 
-dependencies {
-    compile 'ch.ethz.coss.nervousnet:nervousnetLIB:0.7.35'
-}
+<br>
+**The latest version of the nervousnetLIB can be found at: <br>
+`http://jcenter.bintray.com/ch/ethz/coss/nervousnet/nervousnetLIB/`
+`https://bintray.com/ppulikal/maven/nervousnetLIB/`
+<br><br>
+2)	In the manifest file of your Android project define the Nervousnet Permissions:<br>
+`<uses-permission android:name="ch.ethz.coss.nervousnet.hub.BIND_PERM" />`
+<br><br>
 
-**The latest version of the nervousnetLIB can be found at: 
-http://jcenter.bintray.com/ch/ethz/coss/nervousnet/nervousnetLIB/
-https://bintray.com/ppulikal/maven/nervousnetLIB/
-
-2)	In the manifest file of your Android project define the Nervousnet Permissions:
-<uses-permission android:name="ch.ethz.coss.nervousnet.hub.BIND_PERM" />
-
-
-3)	In your main activity implement 
-Interface NervousnetServiceConnectionListener  and its methods
-
-public void onServiceConnected();
-
-public void onServiceDisconnected();
-
-public void onServiceConnectionFailed(ErrorReading errorReading);
+3)	In your main activity implement <br>
+`Interface NervousnetServiceConnectionListener  and its methods<br>`
+`public void onServiceConnected();<br><br>`
+`public void onServiceDisconnected();<br><br>`
+`<brpublic void onServiceConnectionFailed(ErrorReading errorReading);<br><br>`
 
 4)	To connect to the Nervousnet Service
 nervousnetServiceController = new NervousnetServiceController(LightmeterActivity.this, this);
 nervousnetServiceController.connect();
-
