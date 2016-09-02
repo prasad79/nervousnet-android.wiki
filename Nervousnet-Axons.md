@@ -51,10 +51,23 @@ build.gradle (Module) add:<br>
 <br><br>
 3)	In your main activity implement <br>
 `Interface NervousnetServiceConnectionListener  and its methods`<br><br>
-/*`public void onServiceConnected();`<br>
+`public void onServiceConnected();`<br>
 `public void onServiceDisconnected();`<br>
-`<brpublic void onServiceConnectionFailed(ErrorReading errorReading);`*/<br><br>
+`<brpublic void onServiceConnectionFailed(ErrorReading errorReading);`<br><br>
 
 4)	To connect to the Nervousnet Service<br><br>
-nervousnetServiceController = new NervousnetServiceController(LightmeterActivity.this, this);
-nervousnetServiceController.connect();
+`nervousnetServiceController = new NervousnetServiceController(LightmeterActivity.this, this);`
+`nervousnetServiceController.connect();`<br><br>
+
+5)	Once the service is connected a callback is received inside the method<br>
+`onServiceConnected()`
+<br><br>
+6)	To disconnect from the nervousnet Service call:<br>
+`nervousnetServiceController.disconnect();`
+<br><br>
+
+7)	Once your app is connected to the Nervousnet Service you can use the methods to request for sensor data:<br><br>
+`•	SensorReading getLatestReading(long sensorType);`<br>
+`•	void getReading(long sensorType, RemoteCallback cb);`<br>
+`•	void getReadings(long sensorType, long startTime, long endTime, RemoteCallback cb);`<br>
+<br><br>
