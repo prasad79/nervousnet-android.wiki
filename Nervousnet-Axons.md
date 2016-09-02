@@ -18,7 +18,7 @@ https://github.com/nervousnet/nervousnet-android/tree/master/Documents/Technical
 Click on index.html to launch the API documentation in your browser.<br>
 NervousnetRemote.aidl Interface inside nervousnetLIB/aidl folder lists all API’s that can be used by External Apps.<br>
 
-## Sample Extension Project <br>
+## Sample Android Axons Project <br>
 (Inside GitHub project -> Mobile Clients -> Android -> Sample Extensions -> *) <br>
 * Lightmeter : <br>
       https://github.com/nervousnet/nervousnet-android/tree/master/MobileClients/Android/SampleExtensions/Lightmeter<br><br>
