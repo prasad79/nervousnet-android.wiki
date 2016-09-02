@@ -11,5 +11,10 @@ For using the nervousnet mobile API’s requires calling a remote interface defi
 _https://developer.android.com/guide/components/aidl.html#Calling_<br><br>
 
 ## Tools
-* •	Android Studio <br>
-       Please note the eclipse android Plugin is not supported anymore
+* Android Studio <br>
+
+## JavaDoc
+https://github.com/nervousnet/nervousnet-android/tree/master/Documents/Technical/Android/APIs<br>
+Click on index.html to launch the API documentation in your browser.<br>
+NervousnetRemote.aidl Interface inside nervousnetLIB/aidl folder lists all API’s that can be used by External Apps.<br>
+
