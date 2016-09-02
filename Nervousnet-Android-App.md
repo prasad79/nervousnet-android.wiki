@@ -41,9 +41,12 @@ Methods to be added in the future:
 	  `getSumSquare, getTimeRange, sd, var`
 <br><br>
 The list of methods will be updated as and when new functionality will be added. 
+
 <hr>
 ## Steps to build the Nervousnet Android Project
 1. Download or Clone the nervousnet-android project.
 2. Start Android Studio -> File -> Open -> (path to nervousnet-android project/MobileClients/Android/nervousnet)
-3. Build and run the project on an emulator or Android device.
-   
+3. Build and run the project on an emulator or Android device.   
+
+The latest version of the Nervousnet Android App can be downloaded from the following link:
+https://play.google.com/store/apps/details?id=ch.ethz.coss.nervousnet.hub
