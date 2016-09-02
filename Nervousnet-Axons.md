@@ -46,15 +46,14 @@ In Android Studio:<br>
 `http://jcenter.bintray.com/ch/ethz/coss/nervousnet/nervousnetLIB/`
 `https://bintray.com/ppulikal/maven/nervousnetLIB/`
 <br><br>
-2)	In the manifest file of your Android project define the Nervousnet Permissions:<br>
+2)	In the manifest file of your Android project define the Nervousnet Permissions:<br><br>
 `<uses-permission android:name="ch.ethz.coss.nervousnet.hub.BIND_PERM" />`
 <br><br>
-
 3)	In your main activity implement <br>
-`Interface NervousnetServiceConnectionListener  and its methods<br>`
-`public void onServiceConnected();<br><br>`
-`public void onServiceDisconnected();<br><br>`
-`<brpublic void onServiceConnectionFailed(ErrorReading errorReading);<br><br>`
+`Interface NervousnetServiceConnectionListener  and its methods`<br>
+`public void onServiceConnected();`<br><br>
+`public void onServiceDisconnected();`<br><br>
+`<brpublic void onServiceConnectionFailed(ErrorReading errorReading);`<br><br>
 
 4)	To connect to the Nervousnet Service
 nervousnetServiceController = new NervousnetServiceController(LightmeterActivity.this, this);
