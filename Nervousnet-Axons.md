@@ -30,13 +30,13 @@ NervousnetRemote.aidl Interface inside nervousnetLIB/aidl folder lists all APIâ€
 ## Steps to connect your Android App(Axon) to Nervousnet Service:<br>
 1)	Include the nervousnetLIB project as a library project of your Android project. <br>
 In Android Studio:<br>
-`build.gradle (Project) add:`
+build.gradle (Project) add:<br>
 `repositories {`
     `jcenter()`
 `}`
 
 <br>
-`build.gradle (Module) add: `
+build.gradle (Module) add:<br>
 `dependencies {`
     `compile 'ch.ethz.coss.nervousnet:nervousnetLIB:0.7.35'`
 `}`
