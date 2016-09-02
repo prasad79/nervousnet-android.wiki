@@ -1,0 +1,15 @@
+# Axons (An Overview):
+ _Nervousnet Axons are native android applications, hybrid applications, beacons, hardware sensors that connect to the Nervousnet Android mobile application for reading and writing sensor data and related analytical data._
+
+For the Android project, we start with building native axons or apps, that connect to the Nervousnet Mobile Application and request for sensor data.
+<br>
+## Prerequisites
+Since nervousnet Mobile APIs is based on the Android Services and Android Interface Definition Language (AIDL) it would be good to read and understand how it works at:<br>
+_https://developer.android.com/guide/components/services.html_<br>
+_https://developer.android.com/guide/components/aidl.html_<br>
+For using the nervousnet mobile API’s requires calling a remote interface defined with AIDL<br>
+_https://developer.android.com/guide/components/aidl.html#Calling_<br><br>
+
+## Tools
+•	Android Studio 
+       _ (Please note the eclipse android Plugin is not supported anymore)_
